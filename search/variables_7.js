@@ -1,7 +1,7 @@
 var searchData=
 [
   ['handler_5ftype_0',['handler_type',['../classRepSimValHandler.html#ac5926daad7ec99dd952779745f86cb1a',1,'RepSimValHandler']]],
-  ['hours_1',['hours',['../classMPTime.html#a585f38ae68437f5580265fe2da46b336',1,'MPTime::Hours'],['../classMedTime.html#aba1d352f2b9dea19263513a96e559cae',1,'MedTime::Hours']]],
+  ['hours_1',['Hours',['../classMPTime.html#a585f38ae68437f5580265fe2da46b336',1,'MPTime::Hours'],['../classMedTime.html#aba1d352f2b9dea19263513a96e559cae',1,'MedTime::Hours']]],
   ['ht_5fchf_5fdrugs_2',['ht_chf_drugs',['../classRepCreateRegistry.html#a905cb5da5340f3705d9ebb6a9bfa572d',1,'RepCreateRegistry']]],
   ['ht_5fdm_5fdrugs_3',['ht_dm_drugs',['../classRepCreateRegistry.html#a635c15ef8b609bd89afc4b98d585f021',1,'RepCreateRegistry']]],
   ['ht_5fdrugs_4',['ht_drugs',['../classRepCreateRegistry.html#a541d3f2fd2ac522900b44051a65dbf72',1,'RepCreateRegistry']]],

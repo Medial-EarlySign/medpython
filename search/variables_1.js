@@ -1,6 +1,6 @@
 var searchData=
 [
-  ['b0_0',['b0',['../classMultiplyCalculator.html#a3d2c60db85361f49b96b4358a5bb8fc5',1,'MultiplyCalculator::b0'],['../classSumCalculator.html#a2071809179c4bd205797a3a62d1e9a31',1,'SumCalculator::b0']]],
+  ['b0_0',['b0',['../classSumCalculator.html#a2071809179c4bd205797a3a62d1e9a31',1,'SumCalculator::b0'],['../classMultiplyCalculator.html#a3d2c60db85361f49b96b4358a5bb8fc5',1,'MultiplyCalculator::b0']]],
   ['back_5frandom_5fduration_1',['back_random_duration',['../classMedSamplingFixedTime.html#adcd122b2f9d50db5e3e6f4a958672ad5',1,'MedSamplingFixedTime']]],
   ['bag_5ffeat_2',['bag_feat',['../classTQRF__Params.html#ac3b6eb427a9c6eaddca13033f340df31',1,'TQRF_Params']]],
   ['bag_5fprob_3',['bag_prob',['../classTQRF__Params.html#a22723f6e263c07c2e5e66d9df7f24094',1,'TQRF_Params']]],

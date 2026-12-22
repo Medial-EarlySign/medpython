@@ -1,7 +1,7 @@
 var searchData=
 [
   ['unconditional_0',['unconditional',['../classRepProcessor.html#a28beb6c9377af37267599fca4971bff3',1,'RepProcessor']]],
-  ['undefined_1',['undefined',['../classMPTime.html#ab7bc13234c6373fa569306384b6da39a',1,'MPTime::Undefined'],['../classMedTime.html#a56fed486536d7b2f866b11bcf534774d',1,'MedTime::Undefined']]],
+  ['undefined_1',['Undefined',['../classMPTime.html#ab7bc13234c6373fa569306384b6da39a',1,'MPTime::Undefined'],['../classMedTime.html#a56fed486536d7b2f866b11bcf534774d',1,'MedTime::Undefined']]],
   ['ungroupd_5fnames_2',['ungroupd_names',['../classIterativeFeatureSelector.html#ab496a0fa9c6bc8328205286f8cc61e3b',1,'IterativeFeatureSelector']]],
   ['uniform_5frand_3',['uniform_rand',['../classMissingShapExplainer.html#aef9ccf2a77d609f7f58c2bef72e3dc3b',1,'MissingShapExplainer::uniform_rand'],['../classResampleMissingProcessor.html#a5412fae28b7cf01b53a7631070bc5e13',1,'ResampleMissingProcessor::uniform_rand']]],
   ['uniform_5frand_5fp_4',['uniform_rand_p',['../classResampleMissingProcessor.html#ac5a0c9bf49dc4fe2f73a493e84986abd',1,'ResampleMissingProcessor']]],

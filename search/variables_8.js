@@ -11,7 +11,7 @@ var searchData=
   ['impute_5fexisting_5ffeature_8',['impute_existing_feature',['../classModelFeatGenerator.html#ac3406e61d2b6a728fc1127cd30228092',1,'ModelFeatGenerator']]],
   ['impute_5ffeat_5fnames_9',['impute_feat_names',['../classGibbsSampler.html#a0faf5ba0bc28332babd16b01e3996159',1,'GibbsSampler']]],
   ['imputed_10',['imputed',['../classFeatureAttr.html#a4d8f8b9cf67b59150649f312e83bd79a',1,'FeatureAttr']]],
-  ['in_5frange_5fval_11',['in_range_val',['../classRangeCalculator.html#ae604248cec6d6a70a5667851b57add55',1,'RangeCalculator::in_range_val'],['../classExistsCalculator.html#a5c016cbe67af48f00d6bd8fb1d877d3d',1,'ExistsCalculator::in_range_val'],['../classSetCalculator.html#acf2634754c87694907d1b0a8c3d97fb2',1,'SetCalculator::in_range_val']]],
+  ['in_5frange_5fval_11',['in_range_val',['../classRangeCalculator.html#ae604248cec6d6a70a5667851b57add55',1,'RangeCalculator::in_range_val'],['../classSetCalculator.html#acf2634754c87694907d1b0a8c3d97fb2',1,'SetCalculator::in_range_val'],['../classExistsCalculator.html#a5c016cbe67af48f00d6bd8fb1d877d3d',1,'ExistsCalculator::in_range_val']]],
   ['in_5fset_5fname_12',['in_set_name',['../classDrugIntakeGenerator.html#a5bba479aa9b16bc421804aac977671a7',1,'DrugIntakeGenerator::in_set_name'],['../classBasicFeatGenerator.html#a7047a41b4f8eefb78083c33ad212f1f0',1,'BasicFeatGenerator::in_set_name'],['../classSingletonGenerator.html#a3b214c586b1530714de2465a44a1159d',1,'SingletonGenerator::in_set_name']]],
   ['in_5fsig_13',['in_sig',['../classRepCreateBitSignal.html#a84fcabc539431b3b480f831c6882eba1',1,'RepCreateBitSignal']]],
   ['inc_5fstats_14',['inc_stats',['../classROC__Params.html#a997c4d800e493628033006602d42fe0f',1,'ROC_Params']]],

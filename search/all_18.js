@@ -11,7 +11,7 @@ var searchData=
   ['qrf_5fscoring_5fthread_5fparams_8',['qrf_scoring_thread_params',['../structqrf__scoring__thread__params.html',1,'']]],
   ['qrf_5ftree_9',['QRF_Tree',['../classQRF__Tree.html',1,'']]],
   ['qrfglobalrng_10',['QRFglobalRNG',['../classQRFglobalRNG.html',1,'']]],
-  ['quantilelearn_11',['quantilelearn',['../classOutlierSampleFilter.html#a486ff30ee6b8ae423874b674773f4a15',1,'OutlierSampleFilter::quantileLearn()'],['../classRepBasicOutlierCleaner.html#a54d95b66833e089cebfe541774842624',1,'RepBasicOutlierCleaner::quantileLearn()'],['../classRepNbrsOutlierCleaner.html#a41b42a80303b3c6b8e2934bbde43740a',1,'RepNbrsOutlierCleaner::quantileLearn()']]],
+  ['quantilelearn_11',['quantileLearn',['../classRepBasicOutlierCleaner.html#a54d95b66833e089cebfe541774842624',1,'RepBasicOutlierCleaner::quantileLearn()'],['../classRepNbrsOutlierCleaner.html#a41b42a80303b3c6b8e2934bbde43740a',1,'RepNbrsOutlierCleaner::quantileLearn()'],['../classOutlierSampleFilter.html#a486ff30ee6b8ae423874b674773f4a15',1,'OutlierSampleFilter::quantileLearn()']]],
   ['quantiles_12',['quantiles',['../structMedQRFParams.html#af4e2954cebd1851c973be3db67a0d052',1,'MedQRFParams']]],
   ['quantized_5ffeat_13',['Quantized_Feat',['../classQuantized__Feat.html',1,'']]],
   ['quantizedrf_14',['QuantizedRF',['../classQuantizedRF.html',1,'']]]

@@ -1,6 +1,6 @@
 var searchData=
 [
-  ['factor_0',['factor',['../classRepSignalRate.html#a760075e20f788feaab05199c10c3c1b3',1,'RepSignalRate::factor'],['../classRatioCalculator.html#a5260f10362ef435bb0352405da76ecc3',1,'RatioCalculator::factor'],['../classRepAggregateSignal.html#a80285e9ffc75f458bed668c33e6e3526',1,'RepAggregateSignal::factor']]],
+  ['factor_0',['factor',['../classRatioCalculator.html#a5260f10362ef435bb0352405da76ecc3',1,'RatioCalculator::factor'],['../classRepSignalRate.html#a760075e20f788feaab05199c10c3c1b3',1,'RepSignalRate::factor'],['../classRepAggregateSignal.html#a80285e9ffc75f458bed668c33e6e3526',1,'RepAggregateSignal::factor']]],
   ['factor_5fchannel_1',['factor_channel',['../classRepCombineSignals.html#a99c3519211b2117428ce727b7d596396',1,'RepCombineSignals']]],
   ['factors_2',['factors',['../classSumCalculator.html#a5ddc1d314199aed86c044de64cd0d040',1,'SumCalculator::factors'],['../classRepCombineSignals.html#ae1041f9c6562b290b1fc8dcd4fabe1e7',1,'RepCombineSignals::factors'],['../classRepSplitSignal.html#a8df6c1643f817e96884a24c0616f04ce',1,'RepSplitSignal::factors']]],
   ['fairness_5ftarget_5ftype_3',['fairness_target_type',['../classFairnessPostProcessor.html#ad215d3b14018075ce62c65bc6f2102b1',1,'FairnessPostProcessor']]],
@@ -9,7 +9,7 @@ var searchData=
   ['feat_5fmin_5fval_6',['feat_min_val',['../classInputTesterJsonFeature.html#aaf98467ea3527dda777a9e7f47298fbd',1,'InputTesterJsonFeature']]],
   ['feat_5fnames_7',['feat_names',['../classQuantized__Feat.html#a6b049082bf4133bc229b3e8f2a94a660',1,'Quantized_Feat']]],
   ['feats_5fpredictors_8',['feats_predictors',['../classGibbsSampler.html#a48fe49a94e3548389838265b770d900f',1,'GibbsSampler']]],
-  ['feature_5fname_9',['feature_name',['../classFeatureProcessor.html#a6df8eb1e25d11d1e2d96badc75ece70f',1,'FeatureProcessor::feature_name'],['../classFairnessPostProcessor.html#a4d23636896a0db4a7cd04253f472e45c',1,'FairnessPostProcessor::feature_name'],['../classInputTesterJsonFeature.html#a22d9b2c2e63e23c27976d018931c4779',1,'InputTesterJsonFeature::feature_name']]],
+  ['feature_5fname_9',['feature_name',['../classInputTesterJsonFeature.html#a22d9b2c2e63e23c27976d018931c4779',1,'InputTesterJsonFeature::feature_name'],['../classFairnessPostProcessor.html#a4d23636896a0db4a7cd04253f472e45c',1,'FairnessPostProcessor::feature_name'],['../classFeatureProcessor.html#a6df8eb1e25d11d1e2d96badc75ece70f',1,'FeatureProcessor::feature_name']]],
   ['feature_5fnames_10',['feature_names',['../classGetProbFeatProcessor.html#a227cc1351e21c60b3c853ea5506a2960',1,'GetProbFeatProcessor::feature_names'],['../classQuantized__Feat.html#a5668b006df57579a9fa0b4ca061be346',1,'Quantized_Feat::feature_names']]],
   ['feature_5fnumber_11',['feature_number',['../classbart__node.html#a02518fe7eece5ee2f81805b1d28629a7',1,'bart_node']]],
   ['feature_5fprefix_12',['feature_prefix',['../classCategoryDependencyGenerator.html#a7725dcd639bdb3bd01c86084ce4a7ebf',1,'CategoryDependencyGenerator']]],

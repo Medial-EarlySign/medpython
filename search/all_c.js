@@ -1,10 +1,10 @@
 var searchData=
 [
   ['earlysign_20libraries_0',['Medial EarlySign Libraries',['../md_README.html',1,'']]],
-  ['earlysign_20python_20library_1',['Medial EarlySign Python Library',['../md_Internal_2MedPyExport_2generate__binding_2README.html',1,'']]],
+  ['earlysign_20python_20library_1',['Medial EarlySign Python Library',['../dir_2f03d16a8b1bb6a1c50784d576a1128a.html#autotoc_md2',1,'']]],
   ['effected_5ffield_2',['Effected_Field',['../classEffected__Field.html',1,'']]],
   ['egfrcalculator_3',['eGFRCalculator',['../classeGFRCalculator.html',1,'']]],
-  ['eigen_20strong_4',['4. &lt;strong&gt;Eigen&lt;/strong&gt;',['../md_THIRD__PARTY__LICENSES.html#autotoc_md42',1,'']]],
+  ['eigen_4',['4. &lt;b&gt;Eigen&lt;/b&gt;',['../md_THIRD__PARTY__LICENSES.html#autotoc_md42',1,'']]],
   ['elixhausergenerator_5',['ElixhauserGenerator',['../classElixhauserGenerator.html',1,'']]],
   ['elixhausergenerator_2eh_6',['ElixhauserGenerator.h',['../ElixhauserGenerator_8h.html',1,'']]],
   ['embeddinggenerator_7',['EmbeddingGenerator',['../classEmbeddingGenerator.html',1,'']]],
@@ -24,7 +24,7 @@ var searchData=
   ['ethnicity_21',['ethnicity',['../classeGFRCalculator.html#a6d33219f1096e5f308531e8c0e5cf4b3',1,'eGFRCalculator']]],
   ['eventtocontrolpriceratio_22',['eventToControlPriceRatio',['../classMatchingSampleFilter.html#a76960ab61dad10a95d57c7043030b0d4',1,'MatchingSampleFilter']]],
   ['existscalculator_23',['ExistsCalculator',['../classExistsCalculator.html',1,'']]],
-  ['explain_24',['explain',['../classIterativeSetExplainer.html#ac90a123c81bc23b97e6a7d4a80820cde',1,'IterativeSetExplainer::explain()'],['../classLinearExplainer.html#a72a54fcd3fd1f444c63ed35c355b8a79',1,'LinearExplainer::explain()'],['../classKNN__Explainer.html#aeed04e14e986df004bf915ca62152499',1,'KNN_Explainer::explain()'],['../classModelExplainer.html#a40159cd40712a29b7386e342643b5527',1,'ModelExplainer::explain(const MedFeatures &amp;matrix, vector&lt; map&lt; string, float &gt; &gt; &amp;sample_explain_reasons) const =0'],['../classModelExplainer.html#af41d13d76ea58fec066d90de610fe617',1,'ModelExplainer::explain(MedFeatures &amp;matrix) const'],['../classTreeExplainer.html#a5190d4728f904b67b2a443e6cfe14b0e',1,'TreeExplainer::explain()'],['../classMissingShapExplainer.html#a7042051c603844c9424e239105f5603d',1,'MissingShapExplainer::explain()'],['../classShapleyExplainer.html#a11ff1a4dfb683a6a4d7103bb3d5b92e9',1,'ShapleyExplainer::explain()'],['../classLimeExplainer.html#a339532527c5f23985f902b369a2f7e71',1,'LimeExplainer::explain()']]],
+  ['explain_24',['explain',['../classModelExplainer.html#a40159cd40712a29b7386e342643b5527',1,'ModelExplainer::explain(const MedFeatures &amp;matrix, vector&lt; map&lt; string, float &gt; &gt; &amp;sample_explain_reasons) const =0'],['../classModelExplainer.html#af41d13d76ea58fec066d90de610fe617',1,'ModelExplainer::explain(MedFeatures &amp;matrix) const'],['../classTreeExplainer.html#a5190d4728f904b67b2a443e6cfe14b0e',1,'TreeExplainer::explain()'],['../classMissingShapExplainer.html#a7042051c603844c9424e239105f5603d',1,'MissingShapExplainer::explain()'],['../classShapleyExplainer.html#a11ff1a4dfb683a6a4d7103bb3d5b92e9',1,'ShapleyExplainer::explain()'],['../classLimeExplainer.html#a339532527c5f23985f902b369a2f7e71',1,'LimeExplainer::explain()'],['../classKNN__Explainer.html#aeed04e14e986df004bf915ca62152499',1,'KNN_Explainer::explain()'],['../classLinearExplainer.html#a72a54fcd3fd1f444c63ed35c355b8a79',1,'LinearExplainer::explain()'],['../classIterativeSetExplainer.html#ac90a123c81bc23b97e6a7d4a80820cde',1,'IterativeSetExplainer::explain()']]],
   ['explainer_5fdescription_5fconfig_25',['Explainer_description_config',['../classExplainer__description__config.html',1,'']]],
   ['explainer_5fparameters_26',['Explainer_parameters',['../classExplainer__parameters.html',1,'']]],
   ['explainer_5frecord_5fconfig_27',['Explainer_record_config',['../classExplainer__record__config.html',1,'']]],

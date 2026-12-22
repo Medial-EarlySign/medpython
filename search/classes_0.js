@@ -3,7 +3,7 @@ var searchData=
   ['agegenerator_0',['AgeGenerator',['../classAgeGenerator.html',1,'']]],
   ['aggregatepredspostprocessor_1',['AggregatePredsPostProcessor',['../classAggregatePredsPostProcessor.html',1,'']]],
   ['alcoholgenerator_2',['AlcoholGenerator',['../classAlcoholGenerator.html',1,'']]],
-  ['algomarker_3',['algomarker',['../classAlgoMarker.html',1,'AlgoMarker'],['../classAlgoMarker_1_1AlgoMarker_1_1AlgoMarker.html',1,'AlgoMarker.AlgoMarker.AlgoMarker']]],
+  ['algomarker_3',['AlgoMarker',['../classAlgoMarker.html',1,'AlgoMarker'],['../classAlgoMarker_1_1AlgoMarker_1_1AlgoMarker.html',1,'AlgoMarker.AlgoMarker.AlgoMarker']]],
   ['allindexes_4',['AllIndexes',['../classAllIndexes.html',1,'']]],
   ['allversionsiterator_5',['allVersionsIterator',['../classallVersionsIterator.html',1,'']]],
   ['amdata_6',['AMData',['../classAMData.html',1,'']]],
