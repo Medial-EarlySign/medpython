@@ -65,10 +65,16 @@ int MedXGB::Predict(float *x, float *&preds, int nsamples, int nftrs) const
 	if (XGDMatrixCreateFromMat(x, nsamples, nftrs, params.missing_value, &h_test) != 0)
 		MTHROW_AND_ERR("failed to XGDMatrixCreateFromMat: %s\n", XGBGetLastError());
 
-	bst_ulong out_len;
+	bst_ulong const *out_shape = nullptr;
+	bst_ulong out_dim = 0;
 	const float *out_preds;
-	if (XGBoosterPredict(my_learner, h_test, 0, 0, 0, &out_len, &out_preds) != 0)
-		MTHROW_AND_ERR("failed to XGBoosterPredict: %s\n", XGBGetLastError());
+	string cfg = "{ \"type\": 0, \"training\": false, \"iteration_begin\": 0, \"iteration_end\": 0, \"strict_shape\": false }";
+	if (XGBoosterPredictFromDMatrix(my_learner, h_test, cfg.c_str(), &out_shape, &out_dim, &out_preds) != 0)
+		MTHROW_AND_ERR("failed to XGBoosterPredictFromDMatrix: %s\n", XGBGetLastError());
+
+	bst_ulong out_len = (out_dim > 0) ? 1 : 0;
+	for (bst_ulong i = 0; i < out_dim; ++i)
+		out_len *= out_shape[i];
 
 	int64_t len_res = static_cast<int64_t>(nsamples) * static_cast<int64_t>(n_preds_per_sample());
 	if (preds == NULL)
@@ -96,7 +102,8 @@ void MedXGB::calc_feature_contribs(MedMat<float> &mat_x, MedMat<float> &mat_cont
 	if (XGDMatrixCreateFromMat(mat_x.data_ptr(), nsamples, nftrs, params.missing_value, &h_test) == -1)
 		MTHROW_AND_ERR("failed to XGDMatrixCreateFromMat");
 
-	bst_ulong out_len;
+	bst_ulong const *out_shape = nullptr;
+	bst_ulong out_dim = 0;
 	const float *out_preds;
 	const int PRED_CONTRIBS = 4; //, APPROX_CONTRIBS = 8;  , INTERACTION_SHAP = 16;
 	int flags = feat_contrib_flags;
@@ -105,7 +112,19 @@ void MedXGB::calc_feature_contribs(MedMat<float> &mat_x, MedMat<float> &mat_cont
 
 	flags |= PRED_CONTRIBS;
 
-	XGBoosterPredict(my_learner, h_test, flags, 0, 0, &out_len, &out_preds);
+	// translate legacy option_mask bit flags to the JSON predict config
+	int pred_type = 0;
+	if (flags & 1)
+		pred_type = 1; // margin
+	else if (flags & PRED_CONTRIBS)
+		pred_type = 2; // contribution
+	string cfg = "{\"type\": " + to_string(pred_type) + ", \"training\": false, \"iteration_begin\": 0, \"iteration_end\": 0, \"strict_shape\": false}";
+	if (XGBoosterPredictFromDMatrix(my_learner, h_test, cfg.c_str(), &out_shape, &out_dim, &out_preds) != 0)
+		MTHROW_AND_ERR("failed to XGBoosterPredictFromDMatrix: %s\n", XGBGetLastError());
+
+	bst_ulong out_len = (out_dim > 0) ? 1 : 0;
+	for (bst_ulong i = 0; i < out_dim; ++i)
+		out_len *= out_shape[i];
 	for (int i = 0; i < nsamples; i++)
 	{
 		for (int j = 0; j < nftrs; j++)
@@ -594,10 +613,16 @@ void MedXGB::predict_single(const vector<float> &x, vector<float> &preds) const
 
 	// for each thread learner
 	// xgb_mdl->Predict(h_test, false, &wrapper, 0, 0, false, false, false, false);
-	bst_ulong out_len;
+	bst_ulong const *out_shape = nullptr;
+	bst_ulong out_dim = 0;
 	const float *out_preds;
-	if (XGBoosterPredict(booster, h_test, 0, 0, 0, &out_len, &out_preds) != 0)
-		MTHROW_AND_ERR("XGBoosterPredict failed: %s\n", XGBGetLastError());
+	string cfg = "{ \"type\": 0, \"training\": false, \"iteration_begin\": 0, \"iteration_end\": 0, \"strict_shape\": false }";
+	if (XGBoosterPredictFromDMatrix(booster, h_test, cfg.c_str(), &out_shape, &out_dim, &out_preds) != 0)
+		MTHROW_AND_ERR("XGBoosterPredictFromDMatrix failed: %s\n", XGBGetLastError());
+
+	bst_ulong out_len = (out_dim > 0) ? 1 : 0;
+	for (bst_ulong i = 0; i < out_dim; ++i)
+		out_len *= out_shape[i];
 
 	preds.assign(out_preds, out_preds + out_len);
 
